@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rhythm Trainer</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Rhythm <span class="accent">Trainer</span></h1>
+            <p class="subtitle">Метроном · Вправи · Акорди · Тюнер · Чат-помічник</p>
+        </header>
+
+        <div class="tabs">
+            <button class="tab active" data-tab="metronome">Метроном</button>
+            <button class="tab" data-tab="exercise">Вправи</button>
+            <button class="tab" data-tab="chords">Акорди</button>
+            <button class="tab" data-tab="tuner">Тюнер</button>
+            <button class="tab" data-tab="guide">Чат-помічник</button>
+            <button class="tab" data-tab="history">Історія</button>
+        </div>
+
+        <div id="tab-metronome" class="tab-content active">
+            <div class="card">
+                <h2>Метроном</h2>
+                <div class="control-row">
+                    <label for="bpm-slider">Темп: <span id="bpm-value">90</span> BPM</label>
+                    <input type="range" id="bpm-slider" min="40" max="200" value="90">
+                </div>
+                <div class="control-row">
+                    <label for="time-sig">Розмір</label>
+                    <select id="time-sig">
+                        <option value="2/4">2/4</option>
+                        <option value="3/4">3/4</option>
+                        <option value="4/4" selected>4/4</option>
+                        <option value="6/8">6/8</option>
+                    </select>
+                </div>
+                <button id="metro-toggle">Старт</button>
+                <div id="beat-indicator" class="beat-indicator"></div>
+            </div>
+        </div>
+
+        <div id="tab-exercise" class="tab-content">
+            <div class="card">
+                <h2>Ритмічна вправа</h2>
+                <div class="control-row">
+                    <label for="difficulty">Складність</label>
+                    <select id="difficulty">
+                        <option value="easy">Легка</option>
+                        <option value="medium" selected>Середня</option>
+                        <option value="hard">Складна</option>
+                    </select>
+                </div>
+                <div class="control-row">
+                    <label for="ex-time-sig">Розмір</label>
+                    <select id="ex-time-sig">
+                        <option value="2/4">2/4</option>
+                        <option value="3/4">3/4</option>
+                        <option value="4/4" selected>4/4</option>
+                        <option value="6/8">6/8</option>
+                    </select>
+                </div>
+                <button id="generate-btn">Згенерувати</button>
+                <div id="exercise-info" style="display: none; margin-top: 20px;">
+                    <p>Розмір: <strong id="ex-ts"></strong> · BPM: <strong id="ex-bpm"></strong></p>
+                    <div id="pattern-display" class="pattern-display"></div>
+                    <button id="play-pattern-btn">▶ Прослухати патерн</button>
+                    <button id="train-btn" style="background: #d29922; color: #000;">🎯 Тренувати</button>
+                    <p class="hint" id="train-hint" style="display: none; margin-top: 15px;">
+                        Натискайте <b>Пробіл</b> або <b>Enter</b> в такт!
+                    </p>
+                    <div id="train-result" class="tap-feedback" style="margin-top: 10px; font-size: 1.2rem; font-weight: bold;"></div>
+                </div>
+            </div>
+        </div>
+
+        <div id="tab-chords" class="tab-content">
+            <div class="card">
+                <h2>Бібліотека акордів</h2>
+                <div class="control-row">
+                    <label for="instrument">Інструмент</label>
+                    <select id="instrument">
+                        <option value="guitar">Гітара</option>
+                        <option value="ukulele">Укулеле</option>
+                    </select>
+                </div>
+                <div id="chord-list" class="chord-list"></div>
+                <div id="chord-detail" style="display: none; text-align: center; margin-top: 20px;">
+                    <h3 id="chord-name"></h3>
+                    <svg id="chord-svg" width="240" height="280" viewBox="0 0 240 280"></svg>
+                    <p>Аплікатура: <strong id="chord-fingering"></strong></p>
+                    <button id="play-chord">Прослухати акорд</button>
+                </div>
+            </div>
+        </div>
+
+        <div id="tab-tuner" class="tab-content">
+            <div class="card">
+                <h2>Тюнер</h2>
+                <p class="hint">Дозвольте доступ до мікрофона та грайте ноту. Підтримуються струнні та духові інструменти.</p>
+                <div class="control-row">
+                    <label for="tuner-instrument">Інструмент</label>
+                    <select id="tuner-instrument"></select>
+                </div>
+                <button id="tuner-toggle">Почати</button>
+                <div class="tuner-display">
+                    <div id="tuner-note" class="tuner-note">—</div>
+                    <div id="tuner-cents" class="tuner-cents">0 cents</div>
+                    <div class="tuner-bar">
+                        <div id="tuner-indicator" class="tuner-indicator"></div>
+                    </div>
+                </div>
+                <div id="tuning-list" class="tuning-list"></div>
+            </div>
+        </div>
+
+        <div id="tab-guide" class="tab-content">
+            <div class="card">
+                <h2>Музичний чат-помічник</h2>
+                <p class="hint">Запитайте будь-що про музику: теорію, ритм, акорди, стрій, інструменти, техніку.</p>
+                <div id="guide-chat" class="guide-chat"></div>
+                <div class="chat-input-row">
+                    <input type="text" id="guide-input" placeholder="Наприклад: що таке синкопа?" class="search-input">
+                    <button id="guide-send">Запитати</button>
+                </div>
+            </div>
+        </div>
+
+        <div id="tab-history" class="tab-content">
+            <div class="card">
+                <h2>Історія тренувань</h2>
+                <div id="history-list" class="history-list"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="/static/app.js"></script>
+</body>
+</html>
