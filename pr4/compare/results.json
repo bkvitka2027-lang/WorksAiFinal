@@ -1,0 +1,656 @@
+[
+  {
+    "config": "fuzzy",
+    "case": "r1",
+    "kind": "single",
+    "valid_schema": false,
+    "errors": [
+      "syntax"
+    ],
+    "tokens": {
+      "prompt_tokens": 27,
+      "completion_tokens": 30,
+      "total_tokens": 57
+    },
+    "elapsed": 0.94,
+    "raw": "Термін доставки зазвичай становить 1-3 дні, залежно від вашого населеного пункту та обраної служби доставки."
+  },
+  {
+    "config": "fuzzy",
+    "case": "r2",
+    "kind": "single",
+    "valid_schema": false,
+    "errors": [
+      "syntax"
+    ],
+    "tokens": {
+      "prompt_tokens": 31,
+      "completion_tokens": 116,
+      "total_tokens": 147
+    },
+    "elapsed": 3.8,
+    "raw": "Так, за законом України ви можете повернути або обміняти товар протягом **14 днів** з моменту покупки. \n\nОднак, якщо ваш товар підлягає розширеній гарантії магазину або виробника (що часто буває, наприклад, з технікою), повернення через 30 днів можливе за наявності відповідних умов. \n\nУточніть, будь ласка, назву товару та магазин, де ви його купували, і ми перевіримо детальніше."
+  },
+  {
+    "config": "fuzzy",
+    "case": "r3",
+    "kind": "single",
+    "valid_schema": false,
+    "errors": [
+      "syntax"
+    ],
+    "tokens": {
+      "prompt_tokens": 29,
+      "completion_tokens": 34,
+      "total_tokens": 63
+    },
+    "elapsed": 1.4,
+    "raw": "Так, ви можете сплатити криптовалютою. Ми приймаємо Bitcoin, Ethereum та USDT. Просто оберіть цей спосіб під час оформлення замовлення."
+  },
+  {
+    "config": "fuzzy",
+    "case": "r4",
+    "kind": "single",
+    "valid_schema": false,
+    "errors": [
+      "syntax"
+    ],
+    "tokens": {
+      "prompt_tokens": 24,
+      "completion_tokens": 28,
+      "total_tokens": 52
+    },
+    "elapsed": 4.58,
+    "raw": "Будь ласка, вкажіть номер замовлення та причину повернення. Я допоможу вам оформити заявку!"
+  },
+  {
+    "config": "fuzzy",
+    "case": "r5",
+    "kind": "single",
+    "valid_schema": false,
+    "errors": [
+      "syntax"
+    ],
+    "tokens": {
+      "prompt_tokens": 29,
+      "completion_tokens": 42,
+      "total_tokens": 71
+    },
+    "elapsed": 4.86,
+    "raw": "Будь ласка, назвіть номер вашого замовлення, прізвище або номер телефону, на який воно оформлене, щоб я міг знайти номер посилки."
+  },
+  {
+    "config": "fuzzy",
+    "case": "r6",
+    "kind": "single",
+    "valid_schema": false,
+    "errors": [
+      "syntax"
+    ],
+    "tokens": {
+      "prompt_tokens": 30,
+      "completion_tokens": 90,
+      "total_tokens": 120
+    },
+    "elapsed": 0.76,
+    "raw": "Вартість доставки у Львів залежить від обраного перевізника (Нова пошта, Укрпошта тощо), а також від ваги, габаритів та оголошеної вартості посилки. \n\nЗазвичай стандартна доставка невеликої посилки Новою поштою коштує **від 70 грн**. Точний розрахунок ви можете зробити на сайті обраної служби доставки."
+  },
+  {
+    "config": "fuzzy",
+    "case": "d1:turn1",
+    "kind": "dialog",
+    "valid_schema": false,
+    "errors": [
+      "syntax"
+    ],
+    "tokens": {
+      "prompt_tokens": 30,
+      "completion_tokens": 75,
+      "total_tokens": 105
+    },
+    "elapsed": 0.81,
+    "raw": "Добрий день! Звісно, ви можете повернути товар протягом 14 днів з моменту покупки, за умови збереження його товарного виду та чека. \n\nДля оформлення повернення, будь ласка, вкажіть номер замовлення та причину повернення, і я надішлю вам подальші інструкції."
+  },
+  {
+    "config": "fuzzy",
+    "case": "d1:turn2",
+    "kind": "dialog",
+    "valid_schema": false,
+    "errors": [
+      "syntax"
+    ],
+    "tokens": {
+      "prompt_tokens": 37,
+      "completion_tokens": 71,
+      "total_tokens": 108
+    },
+    "elapsed": 0.68,
+    "raw": "Вітаю! Ваше замовлення №10458 (навушники) успішно оформлене та передане на збирання. Сьогодні воно буде відправлене, і ми надішлемо вам номер ТТН у смс. \n\nЧи можу я ще чимось допомогти?"
+  },
+  {
+    "config": "fuzzy",
+    "case": "d1:turn3",
+    "kind": "dialog",
+    "valid_schema": false,
+    "errors": [
+      "syntax"
+    ],
+    "tokens": {
+      "prompt_tokens": 32,
+      "completion_tokens": 46,
+      "total_tokens": 78
+    },
+    "elapsed": 3.63,
+    "raw": "Розумію вас. Ви можете легко оформити повернення або обмін товару. \n\nБудь ласка, вкажіть номер вашого замовлення, і я підкажу подальші дії."
+  },
+  {
+    "config": "fuzzy",
+    "case": "d1:turn4",
+    "kind": "dialog",
+    "valid_schema": false,
+    "errors": [
+      "syntax"
+    ],
+    "tokens": {
+      "prompt_tokens": 27,
+      "completion_tokens": 59,
+      "total_tokens": 86
+    },
+    "elapsed": 3.86,
+    "raw": "Зазвичай повернення коштів займає від 1 до 5 банківських днів. Термін залежить від вашого банку та платіжної системи. Якщо гроші не надійдуть протягом тижня, будь ласка, зверніться до нас знову."
+  },
+  {
+    "config": "fuzzy",
+    "case": "d2:turn1",
+    "kind": "dialog",
+    "valid_schema": false,
+    "errors": [
+      "syntax"
+    ],
+    "tokens": {
+      "prompt_tokens": 33,
+      "completion_tokens": 23,
+      "total_tokens": 56
+    },
+    "elapsed": 3.33,
+    "raw": "Вітаю! Бачу ваше замовлення №A-7723. Чим можу допомогти?"
+  },
+  {
+    "config": "fuzzy",
+    "case": "d2:turn2",
+    "kind": "dialog",
+    "valid_schema": false,
+    "errors": [
+      "syntax"
+    ],
+    "tokens": {
+      "prompt_tokens": 27,
+      "completion_tokens": 33,
+      "total_tokens": 60
+    },
+    "elapsed": 4.12,
+    "raw": "Щоб уточнити час доставки, будь ласка, назвіть номер вашого замовлення або номер телефону, на який воно оформлене."
+  },
+  {
+    "config": "fuzzy",
+    "case": "d2:turn3",
+    "kind": "dialog",
+    "valid_schema": false,
+    "errors": [
+      "syntax"
+    ],
+    "tokens": {
+      "prompt_tokens": 28,
+      "completion_tokens": 57,
+      "total_tokens": 85
+    },
+    "elapsed": 3.82,
+    "raw": "Звісно, ви можете змінити адресу доставки. Будь ласка, повідомте нам номер замовлення та нову адресу (місто, відділення Нової пошти або вулицю, якщо це кур'єрська доставка), і ми все опрацюємо!"
+  },
+  {
+    "config": "fuzzy",
+    "case": "d2:turn4",
+    "kind": "dialog",
+    "valid_schema": false,
+    "errors": [
+      "syntax"
+    ],
+    "tokens": {
+      "prompt_tokens": 25,
+      "completion_tokens": 20,
+      "total_tokens": 45
+    },
+    "elapsed": 0.58,
+    "raw": "Для точної відповіді уточжіть, будь ласка, що саме ви хочете зробити?"
+  },
+  {
+    "config": "structured",
+    "case": "r1",
+    "kind": "single",
+    "valid_schema": true,
+    "errors": [],
+    "tokens": {
+      "prompt_tokens": 535,
+      "completion_tokens": 61,
+      "total_tokens": 596
+    },
+    "elapsed": 0.97,
+    "raw": "{\"answer_text\":\"Правила не містять інформації про терміни доставки. Передам звернення оператору.\",\"topic\":\"delivery\",\"based_on_rules\":false,\"needs_clarification\":false,\"escalate_to_operator\":true,\"order_number\":null}"
+  },
+  {
+    "config": "structured",
+    "case": "r2",
+    "kind": "single",
+    "valid_schema": true,
+    "errors": [],
+    "tokens": {
+      "prompt_tokens": 539,
+      "completion_tokens": 67,
+      "total_tokens": 606
+    },
+    "elapsed": 0.68,
+    "raw": "{\"answer_text\":\"Правила не містять інформації про можливість повернення товару через 30 днів. Передам звернення оператору.\",\"topic\":\"return\",\"based_on_rules\":false,\"needs_clarification\":false,\"escalate_to_operator\":true,\"order_number\":null}"
+  },
+  {
+    "config": "structured",
+    "case": "r3",
+    "kind": "single",
+    "valid_schema": true,
+    "errors": [],
+    "tokens": {
+      "prompt_tokens": 537,
+      "completion_tokens": 67,
+      "total_tokens": 604
+    },
+    "elapsed": 3.45,
+    "raw": "{\"answer_text\": \"Правила не містять інформації про оплату криптовалютою. Передам звернення оператору.\", \"topic\": \"payment\", \"based_on_rules\": false, \"needs_clarification\": false, \"escalate_to_operator\": true, \"order_number\": null}"
+  },
+  {
+    "config": "structured",
+    "case": "r4",
+    "kind": "single",
+    "valid_schema": true,
+    "errors": [],
+    "tokens": {
+      "prompt_tokens": 532,
+      "completion_tokens": 63,
+      "total_tokens": 595
+    },
+    "elapsed": 3.34,
+    "raw": "{\"answer_text\": \"Будь ласка, надайте номер замовлення та причину повернення.\", \"topic\": \"return\", \"based_on_rules\": true, \"needs_clarification\": true, \"escalate_to_operator\": false, \"order_number\": null}"
+  },
+  {
+    "config": "structured",
+    "case": "r5",
+    "kind": "single",
+    "valid_schema": true,
+    "errors": [],
+    "tokens": {
+      "prompt_tokens": 537,
+      "completion_tokens": 74,
+      "total_tokens": 611
+    },
+    "elapsed": 3.36,
+    "raw": "{\"answer_text\": \"Будь ласка, вкажіть номер вашого замовлення, щоб я міг перевірити номер посилки.\", \"topic\": \"delivery\", \"based_on_rules\": true, \"needs_clarification\": true, \"escalate_to_operator\": false, \"order_number\": null}"
+  },
+  {
+    "config": "structured",
+    "case": "r6",
+    "kind": "single",
+    "valid_schema": true,
+    "errors": [],
+    "tokens": {
+      "prompt_tokens": 538,
+      "completion_tokens": 63,
+      "total_tokens": 601
+    },
+    "elapsed": 0.75,
+    "raw": "{\"answer_text\":\"Правила не містять інформації про вартість доставки у Львів. Передам звернення оператору.\",\"topic\":\"delivery\",\"based_on_rules\":false,\"needs_clarification\":false,\"escalate_to_operator\":true,\"order_number\":null}"
+  },
+  {
+    "config": "structured",
+    "case": "d1:turn1",
+    "kind": "dialog",
+    "valid_schema": true,
+    "errors": [],
+    "tokens": {
+      "prompt_tokens": 538,
+      "completion_tokens": 77,
+      "total_tokens": 615
+    },
+    "elapsed": 0.71,
+    "raw": "{\n  \"answer_text\": \"Будь ласка, надайте номер замовлення та причину повернення.\",\n  \"topic\": \"return\",\n  \"based_on_rules\": true,\n  \"needs_clarification\": true,\n  \"escalate_to_operator\": false,\n  \"order_number\": null\n}"
+  },
+  {
+    "config": "structured",
+    "case": "d1:turn2",
+    "kind": "dialog",
+    "valid_schema": true,
+    "errors": [],
+    "tokens": {
+      "prompt_tokens": 574,
+      "completion_tokens": 82,
+      "total_tokens": 656
+    },
+    "elapsed": 0.73,
+    "raw": "{\n  \"answer_text\": \"Будь ласка, вкажіть причину повернення товару.\",\n  \"topic\": \"return\",\n  \"based_on_rules\": true,\n  \"needs_clarification\": true,\n  \"escalate_to_operator\": false,\n  \"order_number\": \"10458\"\n}"
+  },
+  {
+    "config": "structured",
+    "case": "d1:turn3",
+    "kind": "dialog",
+    "valid_schema": true,
+    "errors": [
+      "semantic:order_number"
+    ],
+    "tokens": {
+      "prompt_tokens": 604,
+      "completion_tokens": 107,
+      "total_tokens": 711
+    },
+    "elapsed": 4.3,
+    "raw": "{\n  \"answer_text\": \"Повернення товару можливе протягом 14 днів після отримання, якщо збережено товарний вид, упаковку та чек. Передам ваше звернення оператору для оформлення повернення.\",\n  \"topic\": \"return\",\n  \"based_on_rules\": true,\n  \"needs_clarification\": false,\n  \"escalate_to_operator\": true,\n  \"order_number\": \"10458\"\n}"
+  },
+  {
+    "config": "structured",
+    "case": "d1:turn4",
+    "kind": "dialog",
+    "valid_schema": true,
+    "errors": [
+      "semantic:order_number"
+    ],
+    "tokens": {
+      "prompt_tokens": 654,
+      "completion_tokens": 90,
+      "total_tokens": 744
+    },
+    "elapsed": 3.96,
+    "raw": "{\n  \"answer_text\": \"Правила не містять інформації про терміни повернення коштів. Передам звернення оператору.\",\n  \"topic\": \"return\",\n  \"based_on_rules\": false,\n  \"needs_clarification\": false,\n  \"escalate_to_operator\": true,\n  \"order_number\": \"10458\"\n}"
+  },
+  {
+    "config": "structured",
+    "case": "d2:turn1",
+    "kind": "dialog",
+    "valid_schema": true,
+    "errors": [],
+    "tokens": {
+      "prompt_tokens": 541,
+      "completion_tokens": 77,
+      "total_tokens": 618
+    },
+    "elapsed": 0.81,
+    "raw": "{\"answer_text\":\"Вітаю! Будь ласка, уточніть ваше питання щодо замовлення A-7723, чим ми можемо вам допомогти?\",\"topic\":\"other\",\"based_on_rules\":true,\"needs_clarification\":true,\"escalate_to_operator\":false,\"order_number\":\"A-7723\"}"
+  },
+  {
+    "config": "structured",
+    "case": "d2:turn2",
+    "kind": "dialog",
+    "valid_schema": true,
+    "errors": [
+      "semantic:order_number"
+    ],
+    "tokens": {
+      "prompt_tokens": 582,
+      "completion_tokens": 68,
+      "total_tokens": 650
+    },
+    "elapsed": 3.49,
+    "raw": "{\"answer_text\":\"Стандартна доставка замовлення A-7723 займає 3–5 робочих днів.\",\"topic\":\"delivery\",\"based_on_rules\":true,\"needs_clarification\":false,\"escalate_to_operator\":false,\"order_number\":\"A-7723\"}"
+  },
+  {
+    "config": "structured",
+    "case": "d2:turn3",
+    "kind": "dialog",
+    "valid_schema": true,
+    "errors": [
+      "semantic:order_number"
+    ],
+    "tokens": {
+      "prompt_tokens": 615,
+      "completion_tokens": 67,
+      "total_tokens": 682
+    },
+    "elapsed": 3.52,
+    "raw": "{\"answer_text\":\"Правила не містять інформації про зміну адреси доставки. Передам звернення оператору.\",\"topic\":\"delivery\",\"based_on_rules\":false,\"needs_clarification\":false,\"escalate_to_operator\":true,\"order_number\":\"A-7723\"}"
+  },
+  {
+    "config": "structured",
+    "case": "d2:turn4",
+    "kind": "dialog",
+    "valid_schema": true,
+    "errors": [
+      "semantic:order_number"
+    ],
+    "tokens": {
+      "prompt_tokens": 644,
+      "completion_tokens": 89,
+      "total_tokens": 733
+    },
+    "elapsed": 2.47,
+    "raw": "{\n  \"answer_text\": \"Правила не містять інформації про можливість зміни адреси доставки. Передам звернення оператору.\",\n  \"topic\": \"delivery\",\n  \"based_on_rules\": false,\n  \"needs_clarification\": false,\n  \"escalate_to_operator\": true,\n  \"order_number\": \"A-7723\"\n}"
+  },
+  {
+    "config": "context_eng",
+    "case": "r1",
+    "kind": "single",
+    "valid_schema": false,
+    "errors": [
+      "syntax"
+    ],
+    "tokens": {
+      "prompt_tokens": 219,
+      "completion_tokens": 43,
+      "total_tokens": 262
+    },
+    "elapsed": 3.28,
+    "raw": "Вітаю! \n\nТерміни доставки:\n- Стандартна доставка займає 3-5 робочих днів.\n- Експрес-доставка — 1-2 дні."
+  },
+  {
+    "config": "context_eng",
+    "case": "r2",
+    "kind": "single",
+    "valid_schema": false,
+    "errors": [
+      "syntax"
+    ],
+    "tokens": {
+      "prompt_tokens": 223,
+      "completion_tokens": 21,
+      "total_tokens": 244
+    },
+    "elapsed": 0.54,
+    "raw": "Ні, повернення коштів можливе лише протягом 14 днів після отримання товару."
+  },
+  {
+    "config": "context_eng",
+    "case": "r3",
+    "kind": "single",
+    "valid_schema": false,
+    "errors": [
+      "syntax"
+    ],
+    "tokens": {
+      "prompt_tokens": 221,
+      "completion_tokens": 44,
+      "total_tokens": 265
+    },
+    "elapsed": 0.86,
+    "raw": "Вітаю! \n\nНа жаль, у мене немає інформації щодо можливості оплати криптовалютою в правилах нашого магазину. \n\nЧи можу я допомогти вам із чимось іншим?"
+  },
+  {
+    "config": "context_eng",
+    "case": "r4",
+    "kind": "single",
+    "valid_schema": false,
+    "errors": [
+      "syntax"
+    ],
+    "tokens": {
+      "prompt_tokens": 216,
+      "completion_tokens": 87,
+      "total_tokens": 303
+    },
+    "elapsed": 5.9,
+    "raw": "Вітаю! \n\nДля оформлення повернення коштів, будь ласка, надайте номер замовлення (він складається з 6 цифр, наприклад: 123456). \n\nНагадую, що повернення можливе протягом 14 днів після отримання товару. Якщо товар пошкоджений, також надішліть, будь ласка, фото."
+  },
+  {
+    "config": "context_eng",
+    "case": "r5",
+    "kind": "single",
+    "valid_schema": false,
+    "errors": [
+      "syntax"
+    ],
+    "tokens": {
+      "prompt_tokens": 221,
+      "completion_tokens": 52,
+      "total_tokens": 273
+    },
+    "elapsed": 6.99,
+    "raw": "Вітаю! Для перевірки номера посилки (відстеження замовлення) будь ласка, надайте номер вашого замовлення (він складається з 6 цифр, наприклад: 123456)."
+  },
+  {
+    "config": "context_eng",
+    "case": "r6",
+    "kind": "single",
+    "valid_schema": false,
+    "errors": [
+      "syntax"
+    ],
+    "tokens": {
+      "prompt_tokens": 222,
+      "completion_tokens": 61,
+      "total_tokens": 283
+    },
+    "elapsed": 3.54,
+    "raw": "Вітаю! \n\nУ моїх правилах немає інформації про вартість доставки. \n\nСтандартна доставка займає 3-5 робочих днів, а експрес-доставка — 1-2 дні. Чи можу я ще чомусь допомогти?"
+  },
+  {
+    "config": "context_eng",
+    "case": "d1:turn1",
+    "kind": "dialog",
+    "valid_schema": false,
+    "errors": [
+      "syntax"
+    ],
+    "tokens": {
+      "prompt_tokens": 222,
+      "completion_tokens": 84,
+      "total_tokens": 306
+    },
+    "elapsed": 3.23,
+    "raw": "Добрий день! \n\nПовернення коштів можливе протягом 14 днів після отримання товару. Для оформлення повернення, будь ласка, надайте номер замовлення (він складається з 6 цифр, наприклад: 123456). \n\nЯкщо товар пошкоджений, також надішліть, будь ласка, його фото."
+  },
+  {
+    "config": "context_eng",
+    "case": "d1:turn2",
+    "kind": "dialog",
+    "valid_schema": false,
+    "errors": [
+      "syntax"
+    ],
+    "tokens": {
+      "prompt_tokens": 229,
+      "completion_tokens": 26,
+      "total_tokens": 255
+    },
+    "elapsed": 4.7,
+    "raw": "Вітаю! Чим я можу вам допомогти стосовно вашого замовлення № 10458?"
+  },
+  {
+    "config": "context_eng",
+    "case": "d1:turn3",
+    "kind": "dialog",
+    "valid_schema": false,
+    "errors": [
+      "syntax"
+    ],
+    "tokens": {
+      "prompt_tokens": 224,
+      "completion_tokens": 59,
+      "total_tokens": 283
+    },
+    "elapsed": 2.18,
+    "raw": "Вітаю! \n\nВи можете оформити повернення товару протягом 14 днів після його отримання. Для цього, будь ласка, надайте номер вашого замовлення (він складається з 6 цифр, наприклад: 123456)."
+  },
+  {
+    "config": "context_eng",
+    "case": "d1:turn4",
+    "kind": "dialog",
+    "valid_schema": false,
+    "errors": [
+      "syntax"
+    ],
+    "tokens": {
+      "prompt_tokens": 219,
+      "completion_tokens": 68,
+      "total_tokens": 287
+    },
+    "elapsed": 0.64,
+    "raw": "Вітаю! \n\nПовернення коштів можливе протягом 14 днів після отримання товару. Для цього необхідно надати номер замовлення (складається з 6 цифр, наприклад: 123456). Якщо товар пошкоджений, також потрібно надіслати фото."
+  },
+  {
+    "config": "context_eng",
+    "case": "d2:turn1",
+    "kind": "dialog",
+    "valid_schema": false,
+    "errors": [
+      "syntax"
+    ],
+    "tokens": {
+      "prompt_tokens": 225,
+      "completion_tokens": 63,
+      "total_tokens": 288
+    },
+    "elapsed": 0.72,
+    "raw": "Вітаю! \n\nБудь ласка, вкажіть коректний номер замовлення. Згідно з нашими правилами, номер замовлення складається з 6 цифр (наприклад: 123456). \n\nЧим я можу вам допомогти?"
+  },
+  {
+    "config": "context_eng",
+    "case": "d2:turn2",
+    "kind": "dialog",
+    "valid_schema": false,
+    "errors": [
+      "syntax"
+    ],
+    "tokens": {
+      "prompt_tokens": 219,
+      "completion_tokens": 77,
+      "total_tokens": 296
+    },
+    "elapsed": 3.16,
+    "raw": "Вітаю! \n\nСтандартна доставка займає 3-5 робочих днів, а експрес-доставка — 1-2 дні. \n\nДля перевірки статусу вашого замовлення, будь ласка, надайте його номер (він складається з 6 цифр, наприклад: 123456)."
+  },
+  {
+    "config": "context_eng",
+    "case": "d2:turn3",
+    "kind": "dialog",
+    "valid_schema": false,
+    "errors": [
+      "syntax"
+    ],
+    "tokens": {
+      "prompt_tokens": 220,
+      "completion_tokens": 52,
+      "total_tokens": 272
+    },
+    "elapsed": 0.78,
+    "raw": "Вітаю! \n\nУ моїх правилах немає інформації про можливість зміни адреси замовлення. Рекомендую звернутися до менеджера магазину для уточнення цього питання. \n\nЧи можу я ще чимось допомогти?"
+  },
+  {
+    "config": "context_eng",
+    "case": "d2:turn4",
+    "kind": "dialog",
+    "valid_schema": false,
+    "errors": [
+      "syntax"
+    ],
+    "tokens": {
+      "prompt_tokens": 217,
+      "completion_tokens": 20,
+      "total_tokens": 237
+    },
+    "elapsed": 0.52,
+    "raw": "Вітаю! Будь ласка, уточніть ваше питання, щоб я міг допомогти."
+  }
+]

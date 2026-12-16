@@ -1,11 +1,19 @@
 import os
+import sys
 import time
 import json
+from pathlib import Path
 from dataclasses import dataclass, field
 
 from dotenv import load_dotenv
-from . import llm, tools
-from .tools import Context, ToolResult
+
+_HERE = Path(__file__).resolve().parent
+if str(_HERE) not in sys.path:
+    sys.path.insert(0, str(_HERE))
+
+import llm
+import tools
+from tools import Context, ToolResult
 
 load_dotenv()
 
@@ -48,11 +56,19 @@ def answer(question: str, customer_id: str) -> Answer:
 
     for round_num in range(1, MAX_ROUNDS + 1):
         rounds = round_num
-        
+
         try:
             resp = llm.chat(messages, tool_specs, tool_choice="auto")
         except llm.LLMError as e:
-            return Answer(text=f"Вибачте, сталася технічна помилка: {e}", calls=calls, rounds=rounds, stopped="error", elapsed={"model": total_model_time, "tools": total_tools_time}, usage=total_usage)
+            return Answer(
+                text=f"Вибачте, сталася технічна помилка: {e}",
+                calls=calls,
+                rounds=rounds,
+                stopped="error",
+                model=os.getenv("LLM_MODEL", "gemini-3.5-flash-lite"),
+                elapsed={"model": total_model_time, "tools": total_tools_time},
+                usage=total_usage,
+            )
 
         msg = resp["message"]
         total_model_time += resp["elapsed"]
@@ -65,7 +81,7 @@ def answer(question: str, customer_id: str) -> Answer:
             for tc in msg["tool_calls"]:
                 name = tc["function"]["name"]
                 args_raw = tc["function"]["arguments"]
-                
+
                 t0 = time.time()
                 res = tools.call(name, args_raw, ctx)
                 tools_elapsed = time.time() - t0
@@ -78,13 +94,16 @@ def answer(question: str, customer_id: str) -> Answer:
                     status=res.status,
                     reason=res.reason,
                     result=res.content,
-                    elapsed=tools_elapsed
+                    elapsed=tools_elapsed,
                 ))
 
                 messages.append({
                     "role": "tool",
                     "tool_call_id": tc["id"],
-                    "content": json.dumps(res.content if res.status == "ok" else {"error": res.reason}, ensure_ascii=False)
+                    "content": json.dumps(
+                        res.content if res.status == "ok" else {"error": res.reason},
+                        ensure_ascii=False,
+                    ),
                 })
         else:
             final_text = msg.get("content", "")
@@ -97,14 +116,22 @@ def answer(question: str, customer_id: str) -> Answer:
             total_model_time += resp["elapsed"]
         except Exception:
             final_text = "Вибачте, не вдалося отримати відповідь. Спробуйте пізніше."
-        return Answer(text=final_text, calls=calls, rounds=rounds, stopped="limit", model=MODEL if 'MODEL' in globals() else None, elapsed={"model": total_model_time, "tools": total_tools_time}, usage=total_usage)
+        return Answer(
+            text=final_text,
+            calls=calls,
+            rounds=rounds,
+            stopped="limit",
+            model=os.getenv("LLM_MODEL", "gemini-3.5-flash-lite"),
+            elapsed={"model": total_model_time, "tools": total_tools_time},
+            usage=total_usage,
+        )
 
     return Answer(
         text=final_text,
         calls=calls,
         rounds=rounds,
         stopped="answer",
-        model=os.getenv("LLM_MODEL", "gemini-2.5-flash"),
+        model=os.getenv("LLM_MODEL", "gemini-3.5-flash-lite"),
         elapsed={"model": total_model_time, "tools": total_tools_time},
         usage=total_usage,
     )
